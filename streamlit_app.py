@@ -386,7 +386,15 @@ def main():
     with col1:
         st.markdown("🔊")
     with col2:
-        st.session_state.use_voice_output = st.toggle("Voice Output", value=st.session_state.use_voice_output)
+        tts_available = st.session_state.voice_handler.tts_available
+        st.session_state.use_voice_output = st.toggle(
+            "Voice Output",
+            value=st.session_state.use_voice_output,
+            disabled=not tts_available
+        )
+        if not tts_available:
+            st.caption("⚠️ Not available on this platform")
+    
     
     st.sidebar.divider()
     

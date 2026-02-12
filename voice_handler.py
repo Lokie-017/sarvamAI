@@ -17,11 +17,21 @@ class VoiceHandler:
     def __init__(self):
         """Initialize voice recognition and synthesis engines."""
         self.recognizer = sr.Recognizer()
-        self.tts_engine = pyttsx3.init()
+        self.tts_engine = None
+        self.tts_available = False
         
-        # Configure TTS
-        self.tts_engine.setProperty('rate', 150)  # Speech rate
-        self.tts_engine.setProperty('volume', 0.9)  # Volume
+        # Try to initialize TTS engine, but don't fail if unavailable
+        try:
+            self.tts_engine = pyttsx3.init()
+            
+            # Configure TTS
+            self.tts_engine.setProperty('rate', 150)  # Speech rate
+            self.tts_engine.setProperty('volume', 0.9)  # Volume
+            self.tts_available = True
+        except Exception as e:
+            # TTS not available in this environment (e.g., Streamlit Cloud on Linux)
+            print(f"⚠️ Text-to-speech not available: {str(e)}")
+            self.tts_available = False
         
         self.language_codes = {
             "English": "en-US",
@@ -75,6 +85,11 @@ class VoiceHandler:
         Returns:
             True if successful, False otherwise
         """
+        # Check if TTS is available
+        if not self.tts_available or self.tts_engine is None:
+            print("⚠️ Text-to-speech is not available in this environment.")
+            return False
+        
         try:
             # Configure voice based on language
             voices = self.tts_engine.getProperty('voices')
