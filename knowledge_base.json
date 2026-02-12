@@ -1,0 +1,114 @@
+{
+  "college_name": "Tech Institute of Excellence",
+  "college_location": "Bangalore, India",
+  "college_timing": "9:00 AM - 5:00 PM",
+  "college_phone": "+91-80-XXXX-XXXX",
+  "college_email": "info@techexcellence.edu",
+  "hod_name": {
+    "computer_science": "Dr. Rajesh Kumar",
+    "electronics": "Dr. Priya Singh",
+    "mechanical": "Dr. Arun Kumar Sharma"
+  },
+  "hod_email": {
+    "computer_science": "cse.hod@techexcellence.edu",
+    "electronics": "ece.hod@techexcellence.edu",
+    "mechanical": "mech.hod@techexcellence.edu"
+  },
+  "timetable": {
+    "cse_2_1": {
+      "monday": [
+        {"time": "9:00-10:00", "subject": "Data Structures", "room": "A101"},
+        {"time": "10:00-11:00", "subject": "Web Development", "room": "A102"},
+        {"time": "11:15-12:15", "subject": "Database Management", "room": "Lab-1"},
+        {"time": "12:15-1:15", "subject": "Break", "room": "Cafeteria"},
+        {"time": "1:15-2:15", "subject": "Software Engineering", "room": "A103"}
+      ],
+      "tuesday": [
+        {"time": "9:00-10:00", "subject": "Algorithms", "room": "A101"},
+        {"time": "10:00-11:00", "subject": "Operating Systems", "room": "A104"},
+        {"time": "11:15-12:15", "subject": "Computer Networks", "room": "A105"},
+        {"time": "12:15-1:15", "subject": "Break", "room": "Cafeteria"},
+        {"time": "1:15-2:15", "subject": "Practical Lab", "room": "Lab-2"}
+      ],
+      "wednesday": [
+        {"time": "9:00-10:00", "subject": "Web Development", "room": "A102"},
+        {"time": "10:00-11:00", "subject": "Data Structures", "room": "A101"},
+        {"time": "11:15-12:15", "subject": "Algorithms Practical", "room": "Lab-1"},
+        {"time": "12:15-1:15", "subject": "Break", "room": "Cafeteria"},
+        {"time": "1:15-2:15", "subject": "Seminar", "room": "Auditorium"}
+      ],
+      "thursday": [
+        {"time": "9:00-10:00", "subject": "Software Engineering", "room": "A103"},
+        {"time": "10:00-11:00", "subject": "Database Management", "room": "A106"},
+        {"time": "11:15-12:15", "subject": "Computer Networks Practical", "room": "Lab-3"},
+        {"time": "12:15-1:15", "subject": "Break", "room": "Cafeteria"},
+        {"time": "1:15-2:15", "subject": "Project Work", "room": "A107"}
+      ],
+      "friday": [
+        {"time": "9:00-10:00", "subject": "Operating Systems", "room": "A104"},
+        {"time": "10:00-11:00", "subject": "Ethics in Computing", "room": "A108"},
+        {"time": "11:15-12:15", "subject": "Web Development Practical", "room": "Lab-2"},
+        {"time": "12:15-1:15", "subject": "Break", "room": "Cafeteria"},
+        {"time": "1:15-2:15", "subject": "Discussion Forum", "room": "A101"}
+      ]
+    }
+  },
+  "exam_dates": {
+    "mid_term": {
+      "start_date": "2026-03-15",
+      "end_date": "2026-03-25",
+      "timetable_available": "February 28, 2026"
+    },
+    "end_term": {
+      "start_date": "2026-05-10",
+      "end_date": "2026-05-30",
+      "timetable_available": "April 15, 2026"
+    },
+    "supplementary": {
+      "start_date": "2026-07-05",
+      "end_date": "2026-07-20",
+      "timetable_available": "June 20, 2026"
+    }
+  },
+  "library_hours": {
+    "monday_friday": "8:00 AM - 8:00 PM",
+    "saturday": "9:00 AM - 5:00 PM",
+    "sunday": "Closed",
+    "holidays": "Closed",
+    "library_email": "library@techexcellence.edu",
+    "book_issue_limit": 5,
+    "book_issue_duration_days": 14
+  },
+  "important_dates": {
+    "semester_start": "2026-01-15",
+    "semester_end": "2026-05-30",
+    "annual_day": "2026-03-20",
+    "sports_day": "2026-04-10",
+    "tech_fest": "2026-04-25"
+  },
+  "fees": {
+    "tuition_per_semester": "150000 INR",
+    "hostel_per_semester": "80000 INR",
+    "mess_per_month": "7000 INR",
+    "examination_fee_per_semester": "5000 INR",
+    "registration_fee_once": "10000 INR"
+  },
+  "contact_details": {
+    "principal_office": "+91-80-XXXX-1111",
+    "admission_office": "+91-80-XXXX-2222",
+    "student_affairs": "+91-80-XXXX-3333",
+    "placement_cell": "+91-80-XXXX-4444"
+  },
+  "hostel_information": {
+    "boys_hostel": "Capacity 200, Rooms: Single, Double, Triple occupancy",
+    "girls_hostel": "Capacity 150, Rooms: Single, Double occupancy",
+    "hostel_warden": "Mr. Vikram Singh",
+    "hostel_email": "hostel@techexcellence.edu"
+  },
+  "placement_information": {
+    "average_package": "8.5 LPA",
+    "highest_package": "22 LPA",
+    "companies": ["Google", "Microsoft", "Amazon", "Flipkart", "Accenture", "Infosys", "TCS"],
+    "placement_contact": "placement@techexcellence.edu"
+  }
+}
